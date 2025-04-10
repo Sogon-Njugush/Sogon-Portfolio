@@ -3,7 +3,7 @@ import React from 'react'
 
 const HomePage = () => {
   return (
-    <div className='h-[1500px]'>
+    <div className=''>
       <Home/>
     </div>
   )

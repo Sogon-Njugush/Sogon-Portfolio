@@ -3,7 +3,7 @@ export const BaseInfo = {
     position: "Full Stack Web Developer",
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit porro numquam ad, vero consequuntur aperiam cumque voluptatum pariatur veniam? Qui facilis est ipsam odio cum!",
-    profilePic: "/images/hero.png",
+    profilePic: "https://img.freepik.com/free-photo/view-male-engineer-work-engineers-day-celebration_23-2151615006.jpg?t=st=1744306962~exp=1744310562~hmac=52946a7d6daef55df0a04350e4073db19436745b059d7a3dbc586546893220f9&w=996",
   };
   
   export const aboutInfo = {

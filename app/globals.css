@@ -12,5 +12,12 @@
     .nav__link:hover::after {
       @apply scale-x-100 origin-right;
     }
+
+    .text-bg{
+      background-image: linear-gradient(to right, #8750F7 0%, #FFFFFF 100%);
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
   }
   
