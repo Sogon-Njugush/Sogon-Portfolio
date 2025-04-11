@@ -4,6 +4,8 @@ import About from './About/About'
 import Services from './Services/Services'
 import Project from './Project/Project'
 import Skills from './Skills/Skills'
+import Reviews from './Reviews/Reviews'
+import Blog from './Blog/Blog'
 
 
 const Home = () => {
@@ -14,6 +16,8 @@ const Home = () => {
       <Services/>
       <Project/>
       <Skills/>
+      <Reviews/>
+      <Blog/>
       </div>
   )
 }
