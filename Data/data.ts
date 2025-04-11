@@ -74,22 +74,22 @@ export const BaseInfo = {
   export const projectData = [
     {
       id: 1,
-      image: "/images/p1.png",
+      image: "/images/p1.jpg",
       url: "https://agency-opal-eight.vercel.app/",
     },
     {
       id: 2,
-      image: "/images/p2.png",
+      image: "/images/p2.jpg",
       url: "https://burger-pearl.vercel.app/",
     },
     {
       id: 3,
-      image: "/images/p3.png",
+      image: "/images/p3.jpg",
       url: "https://game-ecommerce-yt.vercel.app/",
     },
     {
       id: 4,
-      image: "/images/p4.png",
+      image: "/images/p4.jpg",
       url: "https://elearning-yt.vercel.app/",
     },
     {
