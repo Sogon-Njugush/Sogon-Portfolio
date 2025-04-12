@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Sora } from "next/font/google";
 import "./globals.css";
 import Responsivenavbar from "@/components/Home/Navbar/Responsivenavbar";
+import Footer from "@/components/Home/Footer/Footer";
+import ScrollToTop from "@/components/Helper/ScrollToTop";
 
 const font = Sora({
   //variable: "--font-sora",
@@ -37,6 +39,8 @@ export default function RootLayout({
       >
         <Responsivenavbar/>
         {children}
+        <Footer/>
+        <ScrollToTop/>
       </body>
     </html>
   );
