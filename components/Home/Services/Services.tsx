@@ -10,8 +10,8 @@ const Services = () => {
         <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 w-[80%] mx-auto items-center mt-20'>
             {/* service data */}
             {
-                servicesData.map((service) =>{
-                    return <div key={service.id}>
+                servicesData.map((service,i) =>{
+                    return <div data-aos="fade-left" data-aos-anchor-placement="top-center" data-aos-delay={`${i*150}`}  key={service.id}>
                         {/* service card */}
                         <ServiceCard service={service}/>
                          </div>

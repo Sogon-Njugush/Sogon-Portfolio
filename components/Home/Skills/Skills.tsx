@@ -9,9 +9,9 @@ const Skills = () => {
         <SectionHeading> My Skills</SectionHeading>
         <div className='mt-20 w-[80%] mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4  xl:grid-cols-5 gap-4 items-center'>
             {
-              skillsData.map((skill) => {
+              skillsData.map((skill, i) => {
                 return (
-                  <div key={skill.id}>
+                  <div data-aos="flip-left" data-aos-anchor-placement="top-center" data-aos-delay={`${i*150}`} key={skill.id}>
                     {/* skill card */}
                     <SkillCard skill={skill}/>
                   </div>

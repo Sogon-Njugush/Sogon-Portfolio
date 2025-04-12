@@ -19,5 +19,17 @@
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 10px;
+      height: 10x;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background-color: #ccc;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background-color: #888;
+      border-radius: 10px;
+    }
+  
   }
   
