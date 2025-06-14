@@ -126,37 +126,37 @@ export const skillsData = [
     id: 2,
     title: "Tailwind CSS",
     image: "/images/tailwindcss-icon.svg",
-    percent: "97%",
+    percent: "88%",
   },
   {
     id: 3,
     title: "JavaScript",
     image: "/images/js.svg",
-    percent: "77%",
+    percent: "92%",
   },
   {
     id: 4,
     title: "TypeScript",
     image: "/images/ts.svg",
-    percent: "67%",
+    percent: "87%",
   },
   {
     id: 5,
     title: "Express JS",
     image: "/images/expressjs-icon.svg",
-    percent: "67%",
+    percent: "96%",
   },
   {
     id: 6,
     title: "Node JS",
     image: "/images/node.svg",
-    percent: "77%",
+    percent: "95%",
   },
   {
     id: 7,
     title: "MongoDB",
     image: "/images/mongo.svg",
-    percent: "65%",
+    percent: "79%",
   },
   {
     id: 8,
@@ -168,7 +168,7 @@ export const skillsData = [
     id: 9,
     title: "PostgreSQL",
     image: "/images/postgresql.svg",
-    percent: "75%",
+    percent: "83%",
   },
   {
     id: 10,
@@ -204,7 +204,7 @@ export const skillsData = [
     id: 15,
     title: "Mysql",
     image: "/images/mysql.svg",
-    percent: "89%",
+    percent: "91%",
   },
 ];
 
