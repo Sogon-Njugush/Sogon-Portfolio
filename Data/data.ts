@@ -14,7 +14,7 @@ export const aboutInfo = {
   client: "50+",
   experience: "5+",
   project: "20+",
-  website: "100+",
+  website: "23+",
 };
 
 export const servicesData = [
@@ -210,37 +210,37 @@ export const skillsData = [
 
 export const clientReviews = [
   {
-    name: "John Doe",
+    name: "Joel MUigai",
     review:
       "Exceptional service! The team delivered exactly what we needed on time. Very professional",
     rating: 5,
-    profession: "Marketing Manager",
-    image: "/images/u1.jpg",
+    profession: "CEO Quavatel Ltd",
+    image: "/images/profile.png", //u1.jpg
   },
   {
-    name: "Jane Smith",
+    name: "Jeff Njoroge",
     review:
-      "Highly skilled developers who understand the client's vision and execute perfectly.",
+      "Highly skilled developer who understand the client's vision and execute perfectly.",
     rating: 4.8,
-    profession: "Business Owner",
-    image: "/images/u2.jpg",
+    profession: "NTTI College",
+    image: "/images/profile.png",
   },
   {
-    name: "Michael Johnson",
+    name: "John Ndivo",
     review:
       "Great communication and excellent results. Our new site performs beautifully.",
     rating: 4.6,
-    profession: "Project Coordinator",
-    image: "/images/u3.jpg",
+    profession: "COT IQ-Things",
+    image: "/images/profile.png",
   },
-  {
-    name: "Emily Brown",
-    review:
-      "Professional, efficient, and highly knowledgeable. Would definitely recommend their services!",
-    rating: 4.9,
-    profession: "Creative Director",
-    image: "/images/u4.jpg",
-  },
+  // {
+  //   name: "Emily Brown",
+  //   review:
+  //     "Professional, efficient, and highly knowledgeable. Would definitely recommend their services!",
+  //   rating: 4.9,
+  //   profession: "Creative Director",
+  //   image: "/images/u4.jpg",
+  // },
 ];
 
 export const blogs = [
