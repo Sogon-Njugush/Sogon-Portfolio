@@ -6,15 +6,17 @@ const ContactForm = () => {
       <h1 className="text-bg text-2xl md:text-3xl lg:text-[2.5rem] font-bold">
         Let&apos;s work together!
       </h1>
+
       <p className="text-gray-200 mt-3 lg:text-base text-xs md:text-sm">
         Whether you have a project idea, need a reliable developer to join your
         team, or just want to say hello I&apos;d love to hear from you. Fill in
         the form below and I&apos;ll get back to you as soon as possible.
         <br />
-        <h2 className="text-gray-200 mt-3 lg:text-base text-xs md:text-sm">
-          📬 Let&apos;s build something amazing together
-        </h2>
       </p>
+      <h2 className="text-gray-200 mt-3 lg:text-base text-xs md:text-sm">
+        📬 Let&apos;s build something amazing together
+      </h2>
+
       {/* input fields  */}
       <form className="mt-8 block w-full overflow-hidden">
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
