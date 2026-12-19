@@ -74,6 +74,16 @@ export const servicesData = [
 
 export const projectData = [
   {
+    id: 6,
+    image: "",
+    url: "",
+  },
+  {
+    id: 7,
+    image: "",
+    url: "",
+  },
+  {
     id: 1,
     image: "/images/nexius-cms.jpg",
     url: "https://nexius-cms-pro.vercel.app",
@@ -105,7 +115,7 @@ export const skillsData = [
     id: 14,
     title: "Nest Js",
     image: "/images/nestjs-icon.svg",
-    percent: "58%",
+    percent: "78%",
   },
   {
     id: 2,
