@@ -1,6 +1,6 @@
 export const BaseInfo = {
   name: "Joseph Njuguna",
-  position: "Full Stack Web Developer",
+  position: "Full Stack Developer",
   description:
     "Skilled in crafting modern, responsive web applications using JavaScript, Nest.js, Next.js, PHP, and MySQL, Postgres. I build user-friendly interfaces and robust backend systems that solve real-world problems. Passionate about clean code, performance, and continuous learning.",
   profilePic:

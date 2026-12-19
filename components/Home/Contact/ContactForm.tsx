@@ -17,7 +17,9 @@ const ContactForm = () => {
         Let&apos;s work <span className="text-gradient">together</span>
       </h3>
       <p className="mt-2.5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-        Whether you have a project idea, need a reliable developer to join your team, or just want to say hello, send a message and I&apos;ll get back to you soon.
+        Whether you have a project idea, need a reliable developer to join your
+        team, or just want to say hello, send a message and I&apos;ll get back
+        to you soon.
       </p>
 
       {submitted && (
@@ -71,7 +73,11 @@ const ContactForm = () => {
           placeholder="Tell me about your project..."
           className="w-full rounded-xl bg-slate-50 dark:bg-[#050a14] text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 px-4 py-3 border border-slate-200 dark:border-slate-800 focus:border-orange-500 outline-none transition-colors text-sm"
         />
-        <button type="submit" className="btn-primary px-8 py-3 text-sm cursor-pointer">
+        <button
+          type="submit"
+          disabled
+          className="btn-primary px-8 py-3 text-sm opacity-50 cursor-not-allowed"
+        >
           Send Message
         </button>
       </form>
