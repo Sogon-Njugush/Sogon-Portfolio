@@ -1,35 +1,56 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white text-slate-900 dark:bg-[#050a14] dark:text-slate-100 transition-colors duration-300 antialiased;
+  }
+}
 
 @layer components {
-    .nav__link {
-      @apply relative text-base font-medium w-fit block text-white;
-    }
-  
-    .nav__link::after {
-      @apply block content-[''] absolute h-[3px] bg-amber-600 w-full scale-x-0 transition duration-300 origin-right;
-    }
-  
-    .nav__link:hover::after {
-      @apply scale-x-100 origin-right;
-    }
-
-    .text-bg{
-      background-image: linear-gradient(to right, #8750F7 0%, #FFFFFF 100%);
-      background-clip: text;
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    .custom-scrollbar::-webkit-scrollbar {
-      width: 10px;
-      height: 10x;
-    }
-    .custom-scrollbar::-webkit-scrollbar-track {
-      background-color: #ccc;
-    }
-    .custom-scrollbar::-webkit-scrollbar-thumb {
-      background-color: #888;
-      border-radius: 10px;
-    }
-  
+  .nav__link {
+    @apply relative text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-orange-600 dark:hover:text-orange-400 transition-colors duration-200 w-fit block;
   }
-  
+  .text-gradient {
+    @apply bg-gradient-to-r from-orange-500 to-red-600 bg-clip-text text-transparent;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-orange-600 hover:bg-orange-700 text-white font-semibold shadow-md hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-200 hover:-translate-y-0.5;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-slate-200 dark:border-slate-800 hover:border-orange-500 dark:hover:border-orange-500 text-slate-800 dark:text-slate-100 font-semibold transition-all duration-200 hover:-translate-y-0.5;
+  }
+  .surface-card {
+    @apply bg-white dark:bg-[#0b1221] border border-slate-200 dark:border-slate-800 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300;
+  }
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 28s linear infinite;
+}
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(148, 163, 184, 0.45);
+  border-radius: 9999px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(234, 88, 12, 0.7);
+}

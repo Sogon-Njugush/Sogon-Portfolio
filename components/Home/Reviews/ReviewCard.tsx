@@ -1,45 +1,49 @@
-import Image from 'next/image';
-import React from 'react'
-import { FaStar } from 'react-icons/fa';
+import Image from "next/image";
+import React from "react";
+import { FaStar } from "react-icons/fa";
 
 type Props = {
-    review: {
-        name: string;
-        review: string;
-        rating: number;
-        image: string;
-        profession: string;
-    }
-}
+  review: {
+    name: string;
+    review: string;
+    rating: number;
+    image: string;
+    profession: string;
+  };
+};
 
-const ReviewCard = ({review}:Props) => {
-    const { name, review:clientReview, rating, image, profession } = review;
+const ReviewCard = ({ review }: Props) => {
+  const { name, review: clientReview, rating, image, profession } = review;
   return (
-    <div className='rounded-md overflow-hidden bg-[#140c1c] m-4'>
-        <div className='p-6'>
-            <Image src={"/images/q.png"} height={50} width={50} alt={name}/>
-            <p className='text-white text-opacity-70'>
-                {clientReview}
-            </p>
-            <Image src={"/images/q.png"} height={50} width={50} alt={name} className='ml-auto'/>
+    <div className="surface-card p-7 h-full flex flex-col justify-between m-2">
+      <div>
+        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange-50 dark:bg-orange-500/10 text-orange-700 dark:text-orange-400 text-xs font-bold mb-5">
+          <FaStar className="w-3.5 h-3.5 text-orange-500" />
+          <span>{rating} / 5.0</span>
         </div>
-        <div className='px-6 py-3 mb-3 w-fit mx-auto rounded-full flex item-center space-x-3 bg-indigo-900 text-white font-bold'>
-            <span>{rating}/5</span>
-            <FaStar className='text-yellow-400'/>
+        <p className="text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
+          &ldquo;{clientReview}&rdquo;
+        </p>
+      </div>
+      <div className="mt-6 pt-5 border-t border-slate-100 dark:border-slate-800 flex items-center gap-3.5">
+        <Image
+          src={image}
+          alt={name}
+          width={42}
+          height={42}
+          className="rounded-full object-cover border border-slate-200 dark:border-slate-700"
+        />
+        <div>
+          <h4 className="text-sm font-bold text-slate-900 dark:text-white">
+            {name}
+          </h4>
+          <p className="text-xs text-slate-500 dark:text-slate-400">
+            {profession}
+          </p>
         </div>
-        <div className='bg-gray-100'>
-        <div className='p-6 flex items-center space-x-6'>
-            <div>
-                <Image src={image} alt={name} width={40} height={40} className='rounded-full'/>
-            </div>
-            <div>
-                <h1 className='text-lg font-bold'>{name}</h1>
-                <p className='text-base text-gray-700'>{profession}</p>
-            </div>
-        </div>
-        </div>
+      </div>
     </div>
-  )
-}
+  );
+};
 
-export default ReviewCard
+export default ReviewCard;

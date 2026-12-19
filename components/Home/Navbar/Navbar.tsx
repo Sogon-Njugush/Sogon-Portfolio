@@ -1,63 +1,70 @@
-"use client"
-import { navLinks } from '@/constant/constant'
-import Image from 'next/image'
-import Link from 'next/link'
-import React, { useEffect, useState } from 'react'
-import { HiBars3BottomRight } from 'react-icons/hi2'
+"use client";
+import { navLinks } from "@/constant/constant";
+import ThemeToggle from "@/components/Theme/ThemeToggle";
+import Link from "next/link";
+import React, { useEffect, useState } from "react";
+import { HiBars3BottomRight } from "react-icons/hi2";
+import { FaCode } from "react-icons/fa";
 
-
-//define props type
 type Props = {
-    openNav: () => void
-}
+  openNav: () => void;
+};
 
-const Navbar = ({openNav}: Props) => {
- 
-    const [navBg,setNavBg] = useState(false)
-    //change navbar background on scroll
-    useEffect(() => {
-        const handler = () => { 
-            if(window.scrollY >= 90){
-                setNavBg(true)
-            }
-            if(window.scrollY < 90){
-                setNavBg(false)
-            }   
-        };
+const Navbar = ({ openNav }: Props) => {
+  const [navBg, setNavBg] = useState(false);
 
-        window.addEventListener('scroll', handler);
-        return () => {
-            window.removeEventListener('scroll', handler);
-        };
-    }, [])
+  useEffect(() => {
+    const handler = () => setNavBg(window.scrollY >= 40);
+    window.addEventListener("scroll", handler);
+    return () => window.removeEventListener("scroll", handler);
+  }, []);
 
   return (
-    <div className={`fixed ${navBg ? 'bg-[#240b39]' : 'fixed'} transition-all duration-200 h-[10vh] z-[10] w-full`}>
-        <div className='flex items-center h-full justify-between w-[95%] sm:w-[90%] xl:w-[80%] mx-auto'>
-            {/* logo */}
-            <Image src="/images/logo.png" alt="logo" width={150} height={150} className='ml-[-1.5rem] sm:ml-0'/>
+    <header
+      className={`fixed top-0 left-0 w-full z-50 h-20 transition-all duration-300 ${
+        navBg
+          ? "bg-white/85 dark:bg-[#050a14]/85 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800/80 shadow-sm"
+          : "bg-transparent"
+      }`}
+    >
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 h-full flex items-center justify-between">
+        <Link href="#home" className="flex items-center gap-2.5 group">
+          <span className="w-9 h-9 rounded-xl bg-gradient-to-br from-orange-500 to-red-600 flex items-center justify-center text-white shadow-md shadow-orange-500/20">
+            <FaCode className="w-4 h-4" />
+          </span>
+          <span className="text-lg font-extrabold tracking-tight text-slate-900 dark:text-white uppercase">
+            Joseph<span className="text-orange-600">.</span>
+          </span>
+        </Link>
 
-            <div className='flex items-center space-x-10'>
-                {/* navlinks */}
-                <div className='hidden lg:flex items-center space-x-8 '>
-                {navLinks.map((link) => {
-                    return (
-                    <Link key={link.id} href={link.url}>
-                        <p className='nav__link'>{link.title}</p>
-                    </Link>
-                )})}
-                </div>
-                {/* login button */}
-                <div className='flex items-center space-x-4'>
-                    <button className='md:px-10 md:py-3 px-8 py-3 text-blue-800 font-semibold sm:text-base text-sm bg-white rounded-lg shadow-md hover:bg-gray-200 transition-all duration-200'>
-                    Hire Me
-                    </button>
-                    <HiBars3BottomRight onClick={openNav} className='w-8 h-8 cursor-pointer text-white lg:hidden'/>
-                </div>
-            </div>
+        <nav className="hidden lg:flex items-center gap-8">
+          {navLinks.map((link) => (
+            <Link key={link.id} href={link.url} className="nav__link">
+              {link.title}
+            </Link>
+          ))}
+        </nav>
+
+        <div className="flex items-center gap-3">
+          <ThemeToggle />
+          <Link
+            href="#contact"
+            className="hidden sm:inline-flex btn-primary px-5 py-2.5 text-sm"
+          >
+            Hire Me
+          </Link>
+          <button
+            type="button"
+            onClick={openNav}
+            aria-label="Open menu"
+            className="lg:hidden w-10 h-10 rounded-full flex items-center justify-center border border-slate-200 dark:border-slate-800 text-slate-800 dark:text-white"
+          >
+            <HiBars3BottomRight className="w-5 h-5" />
+          </button>
         </div>
-    </div>
-  )
-}
+      </div>
+    </header>
+  );
+};
 
-export default Navbar
+export default Navbar;

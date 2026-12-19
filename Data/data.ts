@@ -2,7 +2,7 @@ export const BaseInfo = {
   name: "Joseph Njuguna",
   position: "Full Stack Web Developer",
   description:
-    "Skilled in crafting modern, responsive web applications using JavaScript, React, Node.js, PHP, Python and MySQL. I build user-friendly interfaces and robust backend systems that solve real-world problems. Passionate about clean code, performance, and continuous learning.",
+    "Skilled in crafting modern, responsive web applications using JavaScript, React, Node.js, PHP, and MySQL. I build user-friendly interfaces and robust backend systems that solve real-world problems. Passionate about clean code, performance, and continuous learning.",
   profilePic:
     "https://img.freepik.com/premium-photo/person-coding-project-laptop_1079150-36836.jpg",
 };
@@ -20,15 +20,15 @@ export const aboutInfo = {
 export const servicesData = [
   {
     id: 1,
-    title: " Web Applications",
+    title: "Web Applications",
     description: "Tailored web apps built with the latest technologies.",
     icon: "/images/s1.png",
   },
   {
     id: 2,
-    title: "E-commerce Websites",
+    title: "Wialon Platform",
     description:
-      "Secure online stores with user-friendly shopping and payments.",
+      "Create units and sensors on Wialon Platform and integrate them with APIs.",
     icon: "/images/s2.png",
   },
   {
@@ -75,52 +75,37 @@ export const servicesData = [
 export const projectData = [
   {
     id: 1,
-    image: "/images/ntti.png",
-    url: "https://naivasha-collage-website.vercel.app",
+    image: "/images/nexius-cms.jpg",
+    url: "https://nexius-cms-pro.vercel.app",
   },
   {
     id: 2,
-    image: "/images/qtask.png",
-    url: "https://q-task.vercel.app",
+    image: "/images/ho-pn.jpg",
+    url: "https://ho-pn-frontend.vercel.app",
   },
   {
     id: 3,
-    image: "/images/travel.png",
-    url: "https://travel-delta-red.vercel.app",
+    image: "/images/nexius-site.jpg",
+    url: "https://nexius-pro.vercel.app",
   },
   {
     id: 4,
-    image: "/images/iqthings.png",
-    url: "https://www.iq-things.com/",
+    image: "/images/zanex.jpg",
+    url: "https://zanex.ckzgroup.com",
   },
   {
     id: 5,
-    image: "/images/quavatel.png",
-    url: "https://www.quavatel.com/",
+    image: "/images/ntti.png",
+    url: "https://naivasha-collage-website.vercel.app",
   },
-  {
-    id: 6,
-    image: "/images/trip.png",
-    url: "https://sogon-trip.vercel.app",
-  },
-  // {
-  //   id: 7,
-  //   image: "/images/p7.png",
-  //   url: "https://wdw-ecom.vercel.app/",
-  // },
-  // {
-  //   id: 8,
-  //   image: "/images/p8.png",
-  //   url: "https://webhost-ten.vercel.app/",
-  // },
 ];
 
 export const skillsData = [
   {
-    id: 1,
-    title: "React",
-    image: "/images/react.svg",
-    percent: "90%",
+    id: 14,
+    title: "Nest Js",
+    image: "/images/nestjs-icon.svg",
+    percent: "58%",
   },
   {
     id: 2,
@@ -154,15 +139,9 @@ export const skillsData = [
   },
   {
     id: 7,
-    title: "MongoDB",
-    image: "/images/mongo.svg",
-    percent: "79%",
-  },
-  {
-    id: 8,
-    title: "Python",
-    image: "/images/python.svg",
-    percent: "55%",
+    title: "PHP",
+    image: "/images/html.svg",
+    percent: "50%",
   },
   {
     id: 9,
@@ -186,25 +165,19 @@ export const skillsData = [
     id: 12,
     title: "Docker",
     image: "/images/docker-icon.svg",
-    percent: "69%",
-  },
-  {
-    id: 13,
-    title: "Django",
-    image: "/images/django.svg",
-    percent: "77%",
-  },
-  {
-    id: 14,
-    title: "Nest Js",
-    image: "/images/nestjs-icon.svg",
-    percent: "58%",
+    percent: "40%",
   },
   {
     id: 15,
     title: "Mysql",
     image: "/images/mysql.svg",
     percent: "91%",
+  },
+  {
+    id: 1,
+    title: "React Native",
+    image: "/images/react.svg",
+    percent: "25%",
   },
 ];
 
@@ -214,8 +187,8 @@ export const clientReviews = [
     review:
       "Exceptional service! The team delivered exactly what we needed on time. Very professional",
     rating: 5,
-    profession: "CEO Quavatel Ltd",
-    image: "/images/profile.png", //u1.jpg
+    profession: "CKZ Group",
+    image: "/images/profile.png",
   },
   {
     name: "Jeff Njoroge",
@@ -233,14 +206,6 @@ export const clientReviews = [
     profession: "COT IQ-Things",
     image: "/images/profile.png",
   },
-  // {
-  //   name: "Emily Brown",
-  //   review:
-  //     "Professional, efficient, and highly knowledgeable. Would definitely recommend their services!",
-  //   rating: 4.9,
-  //   profession: "Creative Director",
-  //   image: "/images/u4.jpg",
-  // },
 ];
 
 export const blogs = [
@@ -271,7 +236,7 @@ export const blogs = [
 ];
 
 export const contactData = {
-  phone: "+254(0712589 908)",
+  phone: "+971(503-984-570)",
   email: "josephnjuguna00@gmail.com",
-  address: "Nairobi , Kenya",
+  address: "Ajman , UAE",
 };

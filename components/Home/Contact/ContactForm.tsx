@@ -1,69 +1,79 @@
-import React from "react";
+"use client";
+import React, { useState } from "react";
 
 const ContactForm = () => {
+  const [submitted, setSubmitted] = useState(false);
+
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    setSubmitted(true);
+    e.currentTarget.reset();
+    setTimeout(() => setSubmitted(false), 5000);
+  };
+
   return (
-    <div className="bg-[#140c1c] rounded-lg p-4 sm:p-10">
-      <h1 className="text-bg text-2xl md:text-3xl lg:text-[2.5rem] font-bold">
-        Let&apos;s work together!
-      </h1>
-
-      <p className="text-gray-200 mt-3 lg:text-base text-xs md:text-sm">
-        Whether you have a project idea, need a reliable developer to join your
-        team, or just want to say hello I&apos;d love to hear from you. Fill in
-        the form below and I&apos;ll get back to you as soon as possible.
-        <br />
+    <div className="surface-card p-6 sm:p-10">
+      <h3 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">
+        Let&apos;s work <span className="text-gradient">together</span>
+      </h3>
+      <p className="mt-2.5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+        Whether you have a project idea, need a reliable developer to join your team, or just want to say hello, send a message and I&apos;ll get back to you soon.
       </p>
-      <h2 className="text-gray-200 mt-3 lg:text-base text-xs md:text-sm">
-        📬 Let&apos;s build something amazing together
-      </h2>
 
-      {/* input fields  */}
-      <form className="mt-8 block w-full overflow-hidden">
-        <div className="flex flex-col md:flex-row items-center justify-between gap-4">
+      {submitted && (
+        <div className="mt-5 rounded-xl bg-emerald-50 dark:bg-emerald-500/10 border border-emerald-200 dark:border-emerald-500/20 px-4 py-3 text-sm font-medium text-emerald-700 dark:text-emerald-400">
+          Thanks for reaching out! Your message has been received.
+        </div>
+      )}
+
+      <form onSubmit={handleSubmit} className="mt-7 space-y-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <input
+            required
             type="text"
             placeholder="First Name"
-            className="flex-1 bg-black text-white placeholder:text-gray-600 px-6 py-3 rounded-md border-[1.5px] border-gray-200 border-opacity-15 outline-none w-full"
+            className="w-full rounded-xl bg-slate-50 dark:bg-[#050a14] text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 px-4 py-3 border border-slate-200 dark:border-slate-800 focus:border-orange-500 outline-none transition-colors text-sm"
           />
           <input
+            required
             type="text"
             placeholder="Last Name"
-            className="flex-1 bg-black text-white placeholder:text-gray-600 px-6 py-3 rounded-md border-[1.5px] border-gray-200 border-opacity-15 outline-none w-full"
+            className="w-full rounded-xl bg-slate-50 dark:bg-[#050a14] text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 px-4 py-3 border border-slate-200 dark:border-slate-800 focus:border-orange-500 outline-none transition-colors text-sm"
           />
         </div>
-        <div className="flex mt-5 flex-col md:flex-row items-center justify-between gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <input
+            required
             type="email"
             placeholder="Email address"
-            className="flex-1 bg-black text-white placeholder:text-gray-600 px-6 py-3 rounded-md border-[1.5px] border-gray-200 border-opacity-15 outline-none w-full"
+            className="w-full rounded-xl bg-slate-50 dark:bg-[#050a14] text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 px-4 py-3 border border-slate-200 dark:border-slate-800 focus:border-orange-500 outline-none transition-colors text-sm"
           />
           <input
             type="text"
             placeholder="Phone Number"
-            className="flex-1 bg-black text-white placeholder:text-gray-600 px-6 py-3 rounded-md border-[1.5px] border-gray-200 border-opacity-15 outline-none w-full"
+            className="w-full rounded-xl bg-slate-50 dark:bg-[#050a14] text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 px-4 py-3 border border-slate-200 dark:border-slate-800 focus:border-orange-500 outline-none transition-colors text-sm"
           />
         </div>
-        <div className="">
-          <select className="w-full mt-5 bg-black text-white placeholder:text-gray-600 px-4 py-3.5 rounded-md border-[1.5px] border-gray-200 border-opacity-15 outline-none">
-            <option value={""} disabled defaultValue={""}>
-              Select an Option
-            </option>
-            <option value="frontend">Frontend development</option>
-            <option value="backend">Backend development</option>
-            <option value="fullstack">Fullstack development</option>
-          </select>
-        </div>
-        <div>
-          <textarea
-            rows={7}
-            placeholder="message"
-            className="w-full mt-5 bg-black text-white placeholder:text-gray-600 px-4 py-3.5 rounded-md border-[1.5px] border-gray-200 border-opacity-15 outline-none"></textarea>
-        </div>
-        <div className="mt-4">
-          <button className="px-8 py-3.5 bg-[#7947df] text-white hover:bg-[#5c2fb7] transition-all duration-150 rounded-full">
-            Send Message
-          </button>
-        </div>
+        <select
+          defaultValue=""
+          className="w-full rounded-xl bg-slate-50 dark:bg-[#050a14] text-slate-900 dark:text-white px-4 py-3 border border-slate-200 dark:border-slate-800 focus:border-orange-500 outline-none transition-colors text-sm"
+        >
+          <option value="" disabled>
+            Select a Service
+          </option>
+          <option value="frontend">Frontend Development</option>
+          <option value="backend">Backend Development</option>
+          <option value="fullstack">Full Stack Development</option>
+        </select>
+        <textarea
+          required
+          rows={5}
+          placeholder="Tell me about your project..."
+          className="w-full rounded-xl bg-slate-50 dark:bg-[#050a14] text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 px-4 py-3 border border-slate-200 dark:border-slate-800 focus:border-orange-500 outline-none transition-colors text-sm"
+        />
+        <button type="submit" className="btn-primary px-8 py-3 text-sm cursor-pointer">
+          Send Message
+        </button>
       </form>
     </div>
   );
