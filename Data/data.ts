@@ -2,7 +2,7 @@ export const BaseInfo = {
   name: "Joseph Njuguna",
   position: "Full Stack Web Developer",
   description:
-    "Skilled in crafting modern, responsive web applications using JavaScript, React, Node.js, PHP, and MySQL. I build user-friendly interfaces and robust backend systems that solve real-world problems. Passionate about clean code, performance, and continuous learning.",
+    "Skilled in crafting modern, responsive web applications using JavaScript, Nest.js, Next.js, PHP, and MySQL, Postgres. I build user-friendly interfaces and robust backend systems that solve real-world problems. Passionate about clean code, performance, and continuous learning.",
   profilePic:
     "https://img.freepik.com/premium-photo/person-coding-project-laptop_1079150-36836.jpg",
 };
@@ -11,9 +11,9 @@ export const aboutInfo = {
   title: "",
   description:
     "I'm a dedicated web developer who builds tailored web solutions that blend creativity with technical excellence. With a strong focus on clean design, efficient code, and user-centric functionality, I help businesses and individuals enhance their online presence and achieve their goals.Whether you're looking for a polished user interface, a powerful backend, or a complete full-stack solution, I bring the skills and attention to detail needed to deliver high-quality results.",
-  client: "50+",
+  client: "20+",
   experience: "5+",
-  project: "20+",
+  project: "12+",
   website: "23+",
 };
 
